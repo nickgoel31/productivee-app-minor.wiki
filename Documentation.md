@@ -303,7 +303,11 @@ Overall, the Kanban Subtask Module enhances the task management capabilities of 
 ![Sitemap Whiteboard in Green Purple Basic Style (2)](https://github.com/nickgoel31/productivee-app-minor/assets/158730372/44bc62fa-463f-4c1a-994a-2df11afa54ea)
 
 
-## **Screenshots of the project**
+## Showcase of the project
+
+Below is the showcase for the project, it sums up all the features the project currently have.
+
+https://github.com/nickgoel31/productive-app/assets/158730372/ba34eadc-5af1-4eb4-bb11-5754697a44d0
 
 # **PROJECT LIMITATIONS & CONCLUSION**
 
