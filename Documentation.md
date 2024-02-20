@@ -1,4 +1,4 @@
-# **INTRODUCTION**
+# **Introduction**
 
 The task management app developed for this project stands as a testament to the ever-growing necessity for digital aids in organizing and optimizing productivity. In response to the escalating demand for efficient task management tools, this application emerges with a robust offering comprising three distinctive features, each carefully crafted to address various facets of task organization and execution.
 
